@@ -1,0 +1,39 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  background:#121212;
+  color:#FAF9F6;
+  font-family: Arial, sans-serif;
+  overflow-x:hidden;
+}
+
+.hero-bg{
+  background:
+  linear-gradient(to bottom, rgba(0,0,0,.7), rgba(0,0,0,.75)),
+  url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+}
+
+.glass{
+  backdrop-filter: blur(14px);
+  background: rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.1);
+}
+
+.glow:hover{
+  box-shadow:0 0 30px rgba(198,139,89,.35);
+  transform:translateY(-6px);
+}
+
+:root {
+  --caramel: #C68B59;
+}
+
+.text-caramel { color: #C68B59; }
+.bg-caramel { background-color: #C68B59; }
+.border-caramel { border-color: #C68B59; }
+.text-cream { color: #FAF9F6; }
